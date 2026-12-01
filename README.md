@@ -4,7 +4,7 @@ A neural network written from scratch in NumPy (no deep-learning framework) that
 movement command from its 24 ultrasound sensor readings.
 
 > Course project for **ISP560 Machine Learning**, UiTM Shah Alam (group project).
-> Contributors: **TODO: add your group members' names (with their permission)**
+> Contributors: MUHAMMAD AZIZAN ARIF BIN MOHD AZIZI, MUHAMAD EZUAN HAKIM, AMIRUL HAZIM, ABDUL DANIAL HAIKAL, FREDERICK CHONG
 
 ## Problem
 A SCITOS G5 robot follows a wall around a room. At each time step the 24 ultrasound sensors around its waist give
