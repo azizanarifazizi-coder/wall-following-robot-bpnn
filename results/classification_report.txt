@@ -1,0 +1,18 @@
+Test accuracy: 91.85%  (hidden=60, lr=4.0, epochs=5000, seed=42)
+
+                   precision    recall  f1-score   support
+
+     Move-Forward       0.89      0.93      0.91       441
+ Sharp-Right-Turn       0.96      0.92      0.94       420
+ Slight-Left-Turn       0.91      0.91      0.91        66
+Slight-Right-Turn       0.91      0.88      0.90       165
+
+         accuracy                           0.92      1092
+        macro avg       0.92      0.91      0.91      1092
+     weighted avg       0.92      0.92      0.92      1092
+
+Confusion matrix (rows = true, cols = predicted; order: ['Move-Forward', 'Sharp-Right-Turn', 'Slight-Left-Turn', 'Slight-Right-Turn'])
+[[412  14   2  13]
+ [ 29 385   4   2]
+ [  2   4  60   0]
+ [ 19   0   0 146]]

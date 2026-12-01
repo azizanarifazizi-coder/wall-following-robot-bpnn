@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# dataset is downloaded separately (see data/README.md)
+data/*.data
+data/*.zip
